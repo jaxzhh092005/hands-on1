@@ -1,6 +1,6 @@
 # FINALS HANDS-ON QUIZ #1: SIMPLE USER DIRECTORY
 
-Name: CAÑA, JAZMIN C. 
-Section: BSIT 2B
-GitHub Link: [LINK HERE]
+Name: CAÑA, JAZMIN C. \n
+Section: BSIT 2B\n
+GitHub Link: [LINK HERE]\n
 Deployed Link: [LINK HERE]
